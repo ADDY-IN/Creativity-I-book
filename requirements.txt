@@ -1,0 +1,10 @@
+streamlit==1.37.1
+pydub==0.25.1
+soundfile==0.13.1
+TTS==0.22.0           # XTTS v2 (voice cloning)
+torch==2.7.0          # stable with XTTS (CPU wheel is fine for Mac; installs via pip)
+transformers==4.49.0  # ensure generate() still available for GPT2InferenceModel
+streamlit-audiorec==0.1.3
+streamlit-mic-recorder==0.0.8
+gTTS==2.5.4
+imageio-ffmpeg==0.6.0
